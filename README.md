@@ -15,7 +15,7 @@ Most of my work is in private company repositories, so here it is in words.
 
 - **Solvedblue** (founding engineer, Oct 2026 to now). Built the web app (React, TypeScript) and led its redesign: accessibility failures cut from 530 to 2, Lighthouse accessibility 100 on the six main screens. Built the sending engine (one queue per line, warm-up limits for new lines, opt-out and quiet-hours rules) and ship the production releases with blue-green deploys.
 - **Potluck** (founding engineer, Jun to Oct 2026). Owned Stripe Connect payments, built the live-shopping product and the realtime messaging system, and set up the production infrastructure and deploy pipeline from scratch.
-- **Offa.com** (Jan to Jun 2026). Built and launched [Deal Grader](https://grade.offa.com), a public real-estate deal-scoring tool, and Spyder, a multi-provider SMS and email platform sending 14,000+ messages a week.
+- **Offa.com** (Jan to Jun 2026). Built and launched Deal Grader, a public real-estate deal-scoring tool, and Spyder, a multi-provider SMS and email platform sending 14,000+ messages a week.
 - **Pearls Consulting** (2024 to 2025). A field-inspection platform in Laravel and React, with GitLab CI/CD pipelines deploying to Kubernetes and infrastructure in Terraform.
 
 ## Stack
